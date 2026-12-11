@@ -150,4 +150,4 @@ administrador, y faltar el runtime de Visual C++.
 
 ---
 
-*GTA 5 Online · Actualizado 2026-12-10 · Compartido bajo licencia MIT*
+*GTA 5 Online · Actualizado 2026-12-11 · Compartido bajo licencia MIT*
